@@ -1,0 +1,1 @@
+[DoH - DNS over HTTPS](https://github.com/curl/curl/wiki/DNS-over-HTTPS)
